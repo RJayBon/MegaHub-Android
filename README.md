@@ -12,7 +12,6 @@ This repository is a backup of the source code and assets.
 - Scans songs from internal storage and the user folders
 - Song list with search, artist view, favourites and new songs
 - Song codes for quick entry
-- Export the songbook to XLS
 
 ### Playback
 - MIDI playback with SoundFont music, plus MP3 music and music videos
@@ -20,7 +19,6 @@ This repository is a backup of the source code and assets.
 - On-screen lyrics with timing, lyric styles and a lyric colour picker
 - Key change, tempo change and a channel mixer
 - Guide vocal on or off, with count-in and interludes
-- Backing vocals in the background of the stage
 - Reserve queue: line up the next songs and start them when the current one ends
 
 ### Singing and scoring
@@ -34,14 +32,11 @@ This repository is a backup of the source code and assets.
 - Landscape layout built for tablets and TV screens
 
 ### Controls and settings
-- TV remote support
+- Android TV remote support
 - Grouped Settings screens for audio, lyrics and more
-- App Lock to keep some settings safe
-- Backup and restore
-- Factory reset
+- App Lock to keep some settings safe (JukeBox Version)
 - Help screen
 - Storage location: keep content packs and user files on internal storage or on an SD card
-- Wi-Fi and Bluetooth quick toggles
 
 ### Content
 - Default content packs in OBB files (songs, music videos, music and SoundFonts)
@@ -53,6 +48,7 @@ This repository is a backup of the source code and assets.
 - Recording (paused for now)
 - Zip library support
 - Full interface overhaul, screen by screen
+- Backing vocals in the background of the stage
 
 ## How files are stored
 
