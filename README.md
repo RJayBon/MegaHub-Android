@@ -38,7 +38,9 @@ MegaHub was vibe coded. Most of the code, fixes and checks were written with AI 
 
 ## Status
 
-The app is in active development. This repo is used to back up the project.
+MegaHub is still in the build and test phase. It is not fully finished yet. I am getting closer to the point where I can deploy and maintain it.
+
+This repo is used to back up the project while it is in development.
 
 ## Note
 
