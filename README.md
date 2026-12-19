@@ -4,6 +4,8 @@ MegaHub is an Android karaoke app for singers and karaoke hosts. Browse songs, p
 
 This repository is a backup of the source code and assets.
 
+> **Transparency note:** This app was vibe coded. It was built by working with AI coding tools, guided by a human.
+
 ## Features
 
 - Songbook with search and filters for songs, music videos and backing vocals
@@ -29,6 +31,10 @@ User folders: `BGVs`, `Songs`, `Musics`, `MVs`, `SoundFonts`, `Fonts`
 - Kotlin
 - Android SDK
 - Native C++ MIDI synth with SoundFont support
+
+## How this app was made
+
+MegaHub was vibe coded. Most of the code, fixes and checks were written with AI coding tools. A human chose what to build, tested the app on real devices and directed each change. I share this openly so anyone using or reading this project knows how it was made.
 
 ## Status
 
