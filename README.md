@@ -6,16 +6,53 @@ This repository is a backup of the source code and assets.
 
 > **Transparency note:** This app was vibe coded. It was built by working with AI coding tools, guided by a human.
 
-## Features
+## Current features
 
-- Songbook with search and filters for songs, music videos and backing vocals
-- Karaoke playback with MIDI soundfont music and on-screen lyrics
-- Live score for the singer
-- Reserve queue for the next songs to play
-- Settings for audio, lyrics and storage
-- Storage location setting: keep files on internal storage or on an SD card
-- Default content packs in OBB files, plus user folders in `.MegaHub` for your own files
-- Phone remote app to browse the songbook and control playback over Wi-Fi
+### Library
+- Scans songs from internal storage and the user folders
+- Song list with search, artist view, favourites and new songs
+- Song codes for quick entry
+- Export the songbook to XLS
+
+### Playback
+- MIDI playback with SoundFont music, plus MP3 music and music videos
+- One player screen for all three kinds
+- On-screen lyrics with timing, lyric styles and a lyric colour picker
+- Key change, tempo change and a channel mixer
+- Guide vocal on or off, with count-in and interludes
+- Backing vocals in the background of the stage
+- Reserve queue: line up the next songs and start them when the current one ends
+
+### Singing and scoring
+- Microphone input with effects and an equalizer
+- Volume levels for music, mic and backing vocals
+- Live score at the end of a song
+
+### Look and feel
+- Background clips and photos on the stage
+- Intro and marquee text
+- Landscape layout built for tablets and TV screens
+
+### Controls and settings
+- TV remote support
+- Grouped Settings screens for audio, lyrics and more
+- App Lock to keep some settings safe
+- Backup and restore
+- Factory reset
+- Help screen
+- Storage location: keep content packs and user files on internal storage or on an SD card
+- Wi-Fi and Bluetooth quick toggles
+
+### Content
+- Default content packs in OBB files (songs, music videos, music and SoundFonts)
+- User files in the `.MegaHub` folder
+
+### Not finished yet
+- Phone remote app (songbook and remote control over Wi-Fi)
+- Content download inside the app
+- Recording (paused for now)
+- Zip library support
+- Full interface overhaul, screen by screen
 
 ## How files are stored
 
